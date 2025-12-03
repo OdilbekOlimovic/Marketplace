@@ -1,0 +1,10 @@
+### Post
+POST http://localhost:8080/api/auth/register
+Content-Type: application/json
+
+{
+  "firstname": "Odiljon",
+  "lastname": "Tursunboyev",
+  "email": "tursunboyevo98@gmail.com",
+  "password": "root123"
+}
